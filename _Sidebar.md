@@ -1,0 +1,1 @@
+Other Guides and Information can be found on https://guides.craftingforchrist.net/
