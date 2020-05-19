@@ -1,4 +1,4 @@
-# Multiple changes have been made regarding obtaining end crystals.
+### Multiple changes have been made regarding obtaining end crystals.
 
 The primary way to obtain end crystals is now from end city loot, which will now randomly spawn crystals in the chests found throughout the cities and ships. There should be 1 crystal in each city on average.
 
