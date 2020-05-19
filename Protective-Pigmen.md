@@ -2,4 +2,4 @@ Zombie pigmen (and with 1.16, piglins and zombified piglins) will randomly becom
 
 When you pick up a piece of quartz, there is a roughly 1 in 10 chance that the nearest pigman within 32 blocks of you will become aggressive.
 
-[Demo Video:](https://i.imgur.com/PKy0Mzn.mp4)
+[Example Video:](https://i.imgur.com/PKy0Mzn.mp4)
