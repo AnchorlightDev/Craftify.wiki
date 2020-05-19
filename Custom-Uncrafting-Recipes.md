@@ -1,5 +1,3 @@
-# Custom Uncrafting Recipes
-
 ## Blue Ice
 Blue Ice can be uncrafted into 9 Packed Ice, and Packed Ice can be uncrafted into 9 Ice.
 
