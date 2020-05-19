@@ -1,3 +1,3 @@
-play.craftingforchrist.net
-https://www.craftingforchrist.net/
+play.craftingforchrist.net<br>
+https://www.craftingforchrist.net/<br>
 https://www.craftingforchrist.net/discord
