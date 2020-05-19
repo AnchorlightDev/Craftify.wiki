@@ -1,4 +1,5 @@
-Welcome to the SMP-Datapack wiki!
-This datapack created by Lego_archer_elf for the Crafting For Christ network adds and modifies certain gameplay elements from vanilla Minecraft.
+Welcome to the Crafting For Christ SMP Datapack Wiki.
+
+This datapack has been cretaed by one of our Developers Lego_archer_elf to be used for the Crafting For Christ Network. This datapack adds and modifies certain gameplay elements from Vanilla Minecraft.
 
 
