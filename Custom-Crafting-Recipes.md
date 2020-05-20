@@ -1,3 +1,15 @@
+# Uncrafting
+## Blue Ice
+Blue Ice can be uncrafted into 9 Packed Ice, and Packed Ice can be uncrafted into 9 Ice
+
+![](https://i.imgur.com/m3bjlUB.png)
+![](https://i.imgur.com/0g5ZRZh.png)
+
+## Nether Wart Blocks
+Nether Wart Blocks can be uncrafted into 9 Nether Wart
+
+![](https://i.imgur.com/VvleUIT.png)
+
 # Wood Re-balance
 Crafting 4 logs into the 6-sided Wood now yields 4 Wood, rather than the 3 from the vanilla recipe.
 This applies to all 6 (with 1.16, 8) Wood variants and their stripped versions
